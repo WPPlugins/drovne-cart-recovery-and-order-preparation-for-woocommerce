@@ -1,0 +1,1043 @@
+/* Cart Recovery admin design. Plain CSS with no build step; every rule is scoped to the plugin's own containers. */
+
+.drovne-crl-app,
+.drovne-crl-box {
+	--crl-ink: #14232b;
+	--crl-ink-2: #51616b;
+	--crl-ink-3: #7c8a93;
+	--crl-line: #e3e8ec;
+	--crl-line-2: #f0f3f5;
+	--crl-surface: #fff;
+	--crl-wash: #f6f8f9;
+	--crl-brand: #1b2440;
+	--crl-accent: #0e7c72;
+	--crl-accent-soft: #dff3f0;
+	--crl-up: #0a7a50;
+	--crl-up-soft: #e3f5ec;
+	--crl-down: #b42318;
+	--crl-down-soft: #fdecea;
+	--crl-warn: #a15c07;
+	--crl-warn-soft: #fdf3e0;
+	--crl-radius: 12px;
+	--crl-shadow: 0 1px 2px rgba(20, 35, 43, 0.05), 0 4px 16px rgba(20, 35, 43, 0.05);
+	color: var(--crl-ink);
+	font-size: 13px;
+	line-height: 1.5;
+}
+
+.drovne-crl-app {
+	margin: 16px 20px 40px 0;
+	max-width: 1760px;
+}
+
+.drovne-crl-app *,
+.drovne-crl-box * {
+	box-sizing: border-box;
+}
+
+/* Header */
+
+.drovne-crl-header {
+	align-items: center;
+	background: var(--crl-brand);
+	border-radius: var(--crl-radius);
+	box-shadow: var(--crl-shadow);
+	color: #fff;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px 32px;
+	justify-content: space-between;
+	margin-bottom: 20px;
+	padding: 14px 20px;
+}
+
+.drovne-crl-brand {
+	align-items: center;
+	display: flex;
+	gap: 12px;
+}
+
+.drovne-crl-brand svg {
+	display: block;
+	flex: none;
+}
+
+.drovne-crl-app .drovne-crl-title {
+	color: #fff;
+	font-size: 17px;
+	font-weight: 600;
+	letter-spacing: -0.01em;
+	line-height: 1.2;
+	margin: 0;
+	padding: 0;
+}
+
+.drovne-crl-brand p {
+	color: #aab8c4;
+	font-size: 12px;
+	margin: 2px 0 0;
+}
+
+.drovne-crl-nav {
+	background: rgba(255, 255, 255, 0.09);
+	border-radius: 9px;
+	display: flex;
+	gap: 2px;
+	padding: 3px;
+}
+
+.drovne-crl-nav a {
+	border-radius: 7px;
+	color: #d3dce4;
+	font-size: 13px;
+	font-weight: 500;
+	padding: 6px 14px;
+	text-decoration: none;
+	white-space: nowrap;
+}
+
+.drovne-crl-nav a:hover {
+	color: #fff;
+}
+
+.drovne-crl-nav a[aria-current="page"] {
+	background: #fff;
+	color: var(--crl-brand);
+}
+
+.drovne-crl-nav a:focus-visible,
+.drovne-crl-app a:focus-visible,
+.drovne-crl-btn:focus-visible {
+	box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--crl-accent);
+	outline: none;
+}
+
+/* Notices keep their WordPress look but sit in the layout. */
+
+.drovne-crl-app .notice {
+	border-radius: 8px;
+	margin: 0 0 16px;
+}
+
+/* Stats */
+
+.drovne-crl-stats {
+	display: grid;
+	gap: 14px;
+	grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+	margin-bottom: 20px;
+}
+
+.drovne-crl-stat {
+	background: var(--crl-surface);
+	border: 1px solid var(--crl-line);
+	border-radius: var(--crl-radius);
+	box-shadow: var(--crl-shadow);
+	padding: 16px 18px;
+}
+
+.drovne-crl-stat-label {
+	color: var(--crl-ink-2);
+	display: block;
+	font-size: 12px;
+	font-weight: 500;
+}
+
+.drovne-crl-stat-value {
+	color: var(--crl-ink);
+	display: block;
+	font-size: 25px;
+	font-variant-numeric: tabular-nums;
+	font-weight: 600;
+	letter-spacing: -0.02em;
+	line-height: 1.25;
+	margin-top: 6px;
+}
+
+.drovne-crl-stat-note {
+	color: var(--crl-ink-3);
+	display: block;
+	font-size: 12px;
+	margin-top: 4px;
+}
+
+.drovne-crl-stat.is-alert {
+	background: var(--crl-down-soft);
+	border-color: #f6cfcb;
+}
+
+.drovne-crl-stat.is-alert .drovne-crl-stat-value {
+	color: var(--crl-down);
+}
+
+/* Cards */
+
+.drovne-crl-card {
+	background: var(--crl-surface);
+	border: 1px solid var(--crl-line);
+	border-radius: var(--crl-radius);
+	box-shadow: var(--crl-shadow);
+	margin-bottom: 20px;
+}
+
+.drovne-crl-card.is-danger {
+	border-color: #f0b8b2;
+}
+
+.drovne-crl-card-head {
+	border-bottom: 1px solid var(--crl-line-2);
+	padding: 14px 20px;
+}
+
+.drovne-crl-app .drovne-crl-card-head h2 {
+	color: var(--crl-ink);
+	font-size: 14px;
+	font-weight: 600;
+	margin: 0;
+	padding: 0;
+}
+
+.drovne-crl-card-head p {
+	color: var(--crl-ink-2);
+	margin: 3px 0 0;
+}
+
+.drovne-crl-card-body {
+	padding: 18px 20px;
+}
+
+.drovne-crl-card-foot {
+	border-top: 1px solid var(--crl-line-2);
+	color: var(--crl-ink-3);
+	font-size: 12px;
+	padding: 12px 20px;
+}
+
+.drovne-crl-columns {
+	align-items: start;
+	display: grid;
+	gap: 20px;
+	grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+}
+
+.drovne-crl-head-row {
+	align-items: center;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	justify-content: space-between;
+}
+
+.drovne-crl-table td.drovne-crl-wrap {
+	min-width: 220px;
+	white-space: normal;
+}
+
+/* Toolbar */
+
+.drovne-crl-toolbar {
+	align-items: center;
+	border-bottom: 1px solid var(--crl-line-2);
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	padding: 12px 20px;
+}
+
+.drovne-crl-toolbar-end {
+	margin-left: auto;
+}
+
+.drovne-crl-app select,
+.drovne-crl-app input[type="text"],
+.drovne-crl-app input[type="number"],
+.drovne-crl-app input[type="date"],
+.drovne-crl-app textarea {
+	background-color: #fff;
+	border: 1px solid #cfd7dc;
+	border-radius: 7px;
+	box-shadow: none;
+	color: var(--crl-ink);
+	font-size: 13px;
+	max-width: 100%;
+	min-height: 34px;
+}
+
+.drovne-crl-app select:focus,
+.drovne-crl-app input[type="text"]:focus,
+.drovne-crl-app input[type="number"]:focus,
+.drovne-crl-app input[type="date"]:focus,
+.drovne-crl-app textarea:focus {
+	border-color: var(--crl-accent);
+	box-shadow: 0 0 0 1px var(--crl-accent);
+	outline: none;
+}
+
+.drovne-crl-chip {
+	align-items: center;
+	border: 1px solid #cfd7dc;
+	border-radius: 7px;
+	cursor: pointer;
+	display: inline-flex;
+	gap: 6px;
+	min-height: 34px;
+	padding: 0 10px;
+}
+
+.drovne-crl-app .drovne-crl-chip input {
+	margin: 0;
+}
+
+/* Buttons */
+
+.drovne-crl-btn {
+	align-items: center;
+	background: #fff;
+	border: 1px solid #cfd7dc;
+	border-radius: 7px;
+	color: var(--crl-ink);
+	cursor: pointer;
+	display: inline-flex;
+	font-size: 13px;
+	font-weight: 500;
+	gap: 6px;
+	justify-content: center;
+	min-height: 34px;
+	padding: 0 14px;
+	text-decoration: none;
+	transition: background-color 0.12s, border-color 0.12s;
+}
+
+.drovne-crl-btn:hover {
+	background: var(--crl-wash);
+	border-color: #b6c2c9;
+	color: var(--crl-ink);
+}
+
+.drovne-crl-btn.is-primary {
+	background: var(--crl-accent);
+	border-color: var(--crl-accent);
+	color: #fff;
+}
+
+.drovne-crl-btn.is-primary:hover {
+	background: #a85a0f;
+	border-color: #a85a0f;
+	color: #fff;
+}
+
+.drovne-crl-btn.is-small {
+	font-size: 12px;
+	min-height: 28px;
+	padding: 0 10px;
+}
+
+/* Tables */
+
+.drovne-crl-scroll {
+	overflow-x: auto;
+	position: relative;
+}
+
+.drovne-crl-table {
+	border-collapse: separate;
+	border-spacing: 0;
+	width: 100%;
+}
+
+.drovne-crl-table th {
+	background: var(--crl-wash);
+	border-bottom: 1px solid var(--crl-line);
+	color: var(--crl-ink-2);
+	font-size: 11.5px;
+	font-weight: 600;
+	padding: 10px 14px;
+	text-align: left;
+	white-space: nowrap;
+}
+
+.drovne-crl-table th a {
+	color: inherit;
+	text-decoration: none;
+}
+
+.drovne-crl-table th a:hover,
+.drovne-crl-table th.is-sorted a {
+	color: var(--crl-accent);
+}
+
+.drovne-crl-table td {
+	background: var(--crl-surface);
+	border-bottom: 1px solid var(--crl-line-2);
+	font-variant-numeric: tabular-nums;
+	padding: 11px 14px;
+	vertical-align: middle;
+	white-space: nowrap;
+}
+
+.drovne-crl-table tbody tr:last-child td {
+	border-bottom: 0;
+}
+
+.drovne-crl-table tbody tr:hover td {
+	background: #fafbfc;
+}
+
+.drovne-crl-table .is-num {
+	text-align: right;
+}
+
+.drovne-crl-table .is-empty-row {
+	color: var(--crl-ink-2);
+	padding: 40px 20px;
+	text-align: center;
+}
+
+.drovne-crl-sticky {
+	left: 0;
+	position: sticky;
+	z-index: 1;
+}
+
+.drovne-crl-sub {
+	color: var(--crl-ink-3);
+	display: block;
+	font-size: 12px;
+}
+
+/* Pills */
+
+.drovne-crl-pill {
+	align-items: center;
+	background: var(--crl-line-2);
+	border-radius: 999px;
+	color: var(--crl-ink-2);
+	display: inline-flex;
+	font-size: 11.5px;
+	font-weight: 600;
+	gap: 3px;
+	line-height: 1;
+	padding: 4px 8px;
+	white-space: nowrap;
+}
+
+.drovne-crl-pill.is-up,
+.drovne-crl-pill.is-good {
+	background: var(--crl-up-soft);
+	color: var(--crl-up);
+}
+
+.drovne-crl-pill.is-down,
+.drovne-crl-pill.is-bad {
+	background: var(--crl-down-soft);
+	color: var(--crl-down);
+}
+
+.drovne-crl-pill.is-busy {
+	background: var(--crl-warn-soft);
+	color: var(--crl-warn);
+}
+
+.drovne-crl-pill-link {
+	border-radius: 999px;
+	display: inline-flex;
+	text-decoration: none;
+}
+
+.drovne-crl-pill-link .drovne-crl-pill {
+	transition: box-shadow 0.15s ease;
+}
+
+.drovne-crl-pill-link .drovne-crl-pill::after {
+	content: "\2192";
+	font-weight: 700;
+}
+
+.drovne-crl-pill-link:hover .drovne-crl-pill,
+.drovne-crl-pill-link:focus-visible .drovne-crl-pill {
+	box-shadow: 0 0 0 2px var(--crl-up);
+}
+
+.drovne-crl-pill-link:focus {
+	box-shadow: none;
+	outline: 2px solid var(--crl-accent);
+	outline-offset: 2px;
+}
+
+.drovne-crl-muted {
+	color: var(--crl-ink-3);
+}
+
+/* Pagination */
+
+.drovne-crl-pages {
+	align-items: center;
+	border-top: 1px solid var(--crl-line-2);
+	color: var(--crl-ink-2);
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 12px;
+	justify-content: space-between;
+	padding: 12px 20px;
+}
+
+.drovne-crl-pages .page-numbers {
+	border-radius: 6px;
+	color: var(--crl-ink-2);
+	display: inline-block;
+	min-width: 28px;
+	padding: 4px 8px;
+	text-align: center;
+	text-decoration: none;
+}
+
+.drovne-crl-pages a.page-numbers:hover {
+	background: var(--crl-wash);
+}
+
+.drovne-crl-pages .page-numbers.current {
+	background: var(--crl-accent-soft);
+	color: var(--crl-accent);
+	font-weight: 600;
+}
+
+/* Forms */
+
+.drovne-crl-field {
+	margin-bottom: 18px;
+}
+
+.drovne-crl-field:last-child {
+	margin-bottom: 0;
+}
+
+.drovne-crl-field > label,
+.drovne-crl-field-label {
+	color: var(--crl-ink);
+	display: block;
+	font-weight: 600;
+	margin-bottom: 6px;
+}
+
+.drovne-crl-help {
+	color: var(--crl-ink-2);
+	display: block;
+	font-size: 12px;
+	margin-top: 6px;
+}
+
+.drovne-crl-app .drovne-crl-wide {
+	width: 100%;
+}
+
+.drovne-crl-inline {
+	align-items: center;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.drovne-crl-inline label {
+	align-items: center;
+	display: inline-flex;
+	font-weight: 500;
+	gap: 6px;
+}
+
+.drovne-crl-app .drovne-crl-short {
+	width: 84px;
+}
+
+.drovne-crl-unit {
+	color: var(--crl-ink-2);
+	font-weight: 600;
+}
+
+.drovne-crl-actions {
+	align-items: center;
+	border-top: 1px solid var(--crl-line-2);
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	justify-content: flex-end;
+	padding: 14px 20px;
+}
+
+.drovne-crl-setting {
+	align-items: start;
+	border-bottom: 1px solid var(--crl-line-2);
+	display: grid;
+	gap: 8px 32px;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+	padding: 16px 20px;
+}
+
+.drovne-crl-setting[hidden] {
+	display: none;
+}
+
+.drovne-crl-setting:last-child {
+	border-bottom: 0;
+}
+
+.drovne-crl-setting-title {
+	color: var(--crl-ink);
+	display: block;
+	font-weight: 600;
+}
+
+/* Switch: a real checkbox, so keyboards and screen readers keep working. */
+
+.drovne-crl-switch {
+	align-items: flex-start;
+	cursor: pointer;
+	display: inline-flex;
+	gap: 10px;
+}
+
+.drovne-crl-field > label.drovne-crl-switch {
+	display: inline-flex;
+	font-weight: 500;
+	margin-bottom: 0;
+}
+
+.drovne-crl-app .drovne-crl-switch input {
+	appearance: none;
+	background: #c4ced4;
+	border: 0;
+	border-radius: 999px;
+	box-shadow: none;
+	cursor: pointer;
+	flex: none;
+	height: 20px;
+	margin: 0;
+	min-width: 36px;
+	position: relative;
+	transition: background-color 0.15s;
+	width: 36px;
+}
+
+.drovne-crl-app .drovne-crl-switch input::before {
+	background: #fff;
+	border-radius: 50%;
+	content: "";
+	height: 16px;
+	left: 2px;
+	margin: 0;
+	position: absolute;
+	top: 2px;
+	transition: transform 0.15s;
+	width: 16px;
+}
+
+.drovne-crl-app .drovne-crl-switch input:checked {
+	background: var(--crl-accent);
+}
+
+.drovne-crl-app .drovne-crl-switch input:checked::before {
+	transform: translateX(16px);
+}
+
+.drovne-crl-app .drovne-crl-switch input:focus-visible {
+	box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--crl-accent);
+	outline: none;
+}
+
+/* Small screens */
+
+@media (max-width: 1400px) {
+	.drovne-crl-columns {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	/* In one column the products of the editor come first: they are what the manager works on. */
+	.drovne-crl-columns.is-editor > .drovne-crl-card {
+		order: -1;
+	}
+}
+
+@media (max-width: 960px) {
+	.drovne-crl-setting {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+@media (max-width: 782px) {
+	.drovne-crl-app {
+		margin-right: 10px;
+	}
+
+	.drovne-crl-nav {
+		width: 100%;
+	}
+
+	.drovne-crl-nav a {
+		flex: 1;
+		padding: 6px 8px;
+		text-align: center;
+	}
+
+	.drovne-crl-toolbar-end {
+		margin-left: 0;
+	}
+
+	.drovne-crl-stats {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.drovne-crl-stat-value {
+		font-size: 20px;
+	}
+
+	.drovne-crl-sticky {
+		position: static;
+	}
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.drovne-crl-app *,
+	.drovne-crl-box * {
+		transition: none;
+	}
+}
+
+/* Additions */
+
+.drovne-crl-stat.is-good .drovne-crl-stat-value {
+	color: var(--crl-up);
+}
+
+.drovne-crl-stats.is-compact {
+	grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+	margin-bottom: 16px;
+}
+
+.drovne-crl-stats.is-compact .drovne-crl-stat {
+	box-shadow: none;
+	padding: 12px 14px;
+}
+
+.drovne-crl-stats.is-compact .drovne-crl-stat-value {
+	font-size: 20px;
+}
+
+.drovne-crl-card-body h3 {
+	color: var(--crl-ink);
+	font-size: 13px;
+	font-weight: 600;
+	margin: 18px 0 8px;
+}
+
+.drovne-crl-card-body .drovne-crl-scroll {
+	border: 1px solid var(--crl-line);
+	border-radius: 8px;
+}
+
+.drovne-crl-btn.is-danger {
+	color: var(--crl-down);
+}
+
+.drovne-crl-btn.is-danger:hover {
+	background: var(--crl-down-soft);
+	border-color: #f0b8b2;
+	color: var(--crl-down);
+}
+
+.drovne-crl-row-actions {
+	text-align: right;
+}
+
+.drovne-crl-row-actions form {
+	display: inline;
+	margin: 0 0 0 6px;
+}
+
+.drovne-crl-actions form {
+	margin: 0;
+}
+
+.drovne-crl-progress {
+	background: var(--crl-line-2);
+	border-radius: 999px;
+	height: 10px;
+	margin: 4px 0 8px;
+	overflow: hidden;
+}
+
+.drovne-crl-progress span {
+	background: var(--crl-accent);
+	display: block;
+	height: 100%;
+	transition: width 0.3s;
+}
+
+.drovne-crl-export-row {
+	align-items: center;
+	border-bottom: 1px solid var(--crl-line-2);
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px 20px;
+	justify-content: space-between;
+	padding: 0 0 14px;
+	margin-bottom: 14px;
+}
+
+.drovne-crl-columns-list {
+	background: none;
+	color: var(--crl-ink-3);
+	display: block;
+	font-size: 11.5px;
+	margin-top: 4px;
+	padding: 0;
+}
+
+.drovne-crl-codes-list code {
+	background: var(--crl-wash);
+	border: 1px solid var(--crl-line);
+	border-radius: 5px;
+	display: inline-block;
+	margin: 0 4px 4px 0;
+	padding: 2px 6px;
+}
+
+.drovne-crl-app input[type="search"],
+.drovne-crl-app input[type="file"] {
+	max-width: 100%;
+}
+
+.drovne-crl-app input[type="search"] {
+	background-color: #fff;
+	border: 1px solid #cfd7dc;
+	border-radius: 7px;
+	min-height: 34px;
+}
+
+.drovne-crl-app .drovne-crl-switch span {
+	padding-top: 1px;
+}
+
+
+/* Cart Recovery additions */
+
+.drovne-crl-table .is-empty-row {
+	padding: 36px 16px;
+}
+
+.drovne-crl-empty-title {
+	color: var(--crl-ink);
+	display: block;
+	font-size: 14px;
+	font-weight: 600;
+	margin-bottom: 4px;
+}
+
+.drovne-crl-checklist {
+	display: grid;
+	gap: 14px;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.drovne-crl-checklist li {
+	align-items: flex-start;
+	display: grid;
+	gap: 12px;
+	grid-template-columns: 92px minmax(0, 1fr);
+	margin: 0;
+}
+
+.drovne-crl-checklist .drovne-crl-pill {
+	justify-self: start;
+}
+
+.drovne-crl-table td .drovne-crl-sub {
+	display: block;
+}
+
+.drovne-crl-app .drovne-crl-head-row .drovne-crl-inline {
+	flex-wrap: wrap;
+}
+
+@media (max-width: 782px) {
+	.drovne-crl-checklist li {
+		grid-template-columns: minmax(0, 1fr);
+		gap: 4px;
+	}
+}
+
+.drovne-crl-table form.drovne-crl-row-actions {
+	display: inline-block;
+	margin: 0 0 0 6px;
+	text-align: left;
+	vertical-align: middle;
+}
+
+/* Prepared cart editor */
+
+.drovne-crl-add-line {
+	align-items: center;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.drovne-crl-add-line .select2-container {
+	flex: 1 1 260px;
+	min-width: 0;
+}
+
+.drovne-crl-app .drovne-crl-field .select2-container {
+	max-width: 100%;
+	width: 100% !important;
+}
+
+.drovne-crl-copy {
+	flex-wrap: nowrap;
+}
+
+.drovne-crl-copy input {
+	min-width: 0;
+}
+
+.drovne-crl-table tfoot th,
+.drovne-crl-table tfoot td {
+	border-top: 1px solid var(--crl-line);
+	padding: 12px 16px;
+	text-align: right;
+}
+
+.drovne-crl-row-end {
+	text-align: right;
+	white-space: nowrap;
+}
+
+
+/* Cart detail */
+
+.drovne-crl-back {
+	margin: 0 0 12px;
+}
+
+.drovne-crl-row-link {
+	color: var(--crl-ink);
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.drovne-crl-row-link:hover {
+	color: var(--crl-accent);
+	text-decoration: underline;
+}
+
+.drovne-crl-facts {
+	display: grid;
+	gap: 12px 24px;
+	grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+	margin: 0;
+}
+
+.drovne-crl-facts dt {
+	color: var(--crl-ink-3);
+	font-size: 11px;
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+}
+
+.drovne-crl-facts dd {
+	margin: 2px 0 0;
+}
+
+.drovne-crl-timeline {
+	border-left: 2px solid var(--crl-line);
+	list-style: none;
+	margin: 0 0 0 6px;
+	padding: 0;
+}
+
+.drovne-crl-timeline li {
+	margin: 0 0 16px;
+	padding-left: 18px;
+	position: relative;
+}
+
+.drovne-crl-timeline li::before {
+	background: var(--crl-surface);
+	border: 2px solid var(--crl-ink-3);
+	border-radius: 50%;
+	content: "";
+	height: 10px;
+	left: -7px;
+	position: absolute;
+	top: 3px;
+	width: 10px;
+}
+
+.drovne-crl-timeline li.is-ordered::before,
+.drovne-crl-timeline li.is-restored::before {
+	background: var(--crl-up);
+	border-color: var(--crl-up);
+}
+
+.drovne-crl-timeline li.is-abandoned::before,
+.drovne-crl-timeline li.is-expired::before,
+.drovne-crl-timeline li.is-unsubscribed::before {
+	border-color: var(--crl-down);
+}
+
+.drovne-crl-timeline li.is-email-sent::before,
+.drovne-crl-timeline li.is-sent::before {
+	border-color: var(--crl-accent);
+}
+
+.drovne-crl-timeline-label {
+	display: block;
+	font-weight: 600;
+}
+
+.drovne-crl-timeline time {
+	color: var(--crl-ink-3);
+	font-size: 12px;
+}
+
+
+/* Overview sections */
+
+.drovne-crl-section-head {
+	align-items: center;
+	margin: 4px 0 10px;
+}
+
+.drovne-crl-app .drovne-crl-section-head h2 {
+	color: var(--crl-ink-2);
+	font-size: 12px;
+	font-weight: 600;
+	letter-spacing: 0.05em;
+	margin: 0;
+	text-transform: uppercase;
+}
+
+.drovne-crl-segmented {
+	background: var(--crl-line-2);
+	border-radius: 8px;
+	display: inline-flex;
+	gap: 2px;
+	padding: 3px;
+}
+
+.drovne-crl-segmented a {
+	border-radius: 6px;
+	color: var(--crl-ink-2);
+	font-size: 12px;
+	font-weight: 600;
+	padding: 4px 12px;
+	text-decoration: none;
+}
+
+.drovne-crl-segmented a[aria-current="true"] {
+	background: var(--crl-surface);
+	box-shadow: 0 1px 2px rgba(20, 35, 43, 0.08);
+	color: var(--crl-ink);
+}

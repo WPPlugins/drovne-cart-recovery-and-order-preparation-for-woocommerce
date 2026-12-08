@@ -1,0 +1,1244 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DROVNE Cart Recovery and Order Preparation for WooCommerce\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-03T08:03:33+00:00\n"
+"PO-Revision-Date: 2026-12-03T08:03:33+00:00\n"
+"Language: it_IT\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: drovne-cart-recovery-and-order-preparation-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: drovne-cart-recovery-and-order-preparation-for-woocommerce.php
+#: includes/woocommerce/class-privacy.php:41
+msgid "DROVNE Cart Recovery and Order Preparation for WooCommerce"
+msgstr "DROVNE Cart Recovery and Order Preparation for WooCommerce"
+
+#. Description of the plugin
+#: drovne-cart-recovery-and-order-preparation-for-woocommerce.php
+msgid "Saves the carts customers leave behind and lets the shop prepare carts for them, both reopened with a link."
+msgstr "Salva i carrelli lasciati dai clienti e permette al negozio di preparare carrelli per loro, riaperti entrambi con un link."
+
+#. Author of the plugin
+#: drovne-cart-recovery-and-order-preparation-for-woocommerce.php
+msgid "DROVNE"
+msgstr "DROVNE"
+
+#. Author URI of the plugin
+#: drovne-cart-recovery-and-order-preparation-for-woocommerce.php
+msgid "https://profiles.wordpress.org/drovne/"
+msgstr "https://profiles.wordpress.org/drovne/"
+
+#: includes/class-admin-page.php:71
+msgid "Overview"
+msgstr "Panoramica"
+
+#: includes/class-admin-page.php:72
+#: includes/class-admin-page.php:373
+msgid "Carts"
+msgstr "Carrelli"
+
+#: includes/class-admin-page.php:73
+msgid "Prepare a cart"
+msgstr "Prepara un carrello"
+
+#: includes/class-admin-page.php:74
+msgid "Settings"
+msgstr "Impostazioni"
+
+#: includes/class-admin-page.php:85
+#: includes/class-admin-page.php:86
+#: includes/class-admin-page.php:160
+msgid "Cart Recovery"
+msgstr "Cart Recovery"
+
+#: includes/class-admin-page.php:148
+msgid "You do not have permission to view this page."
+msgstr "Non hai i permessi per vedere questa pagina."
+
+#: includes/class-admin-page.php:161
+msgid "Carts customers left behind, and carts you prepare for them."
+msgstr "I carrelli lasciati dai clienti e quelli che prepari per loro."
+
+#: includes/class-admin-page.php:164
+msgid "Cart Recovery sections"
+msgstr "Sezioni di Cart Recovery"
+
+#: includes/class-admin-page.php:195
+msgid "Settings saved."
+msgstr "Impostazioni salvate."
+
+#: includes/class-admin-page.php:196
+msgid "Cart saved as a draft. Copy the link or send it by email."
+msgstr "Carrello salvato come bozza. Copia il link o invialo per email."
+
+#: includes/class-admin-page.php:197
+msgid "Cart sent to the customer by email."
+msgstr "Carrello inviato al cliente per email."
+
+#: includes/class-admin-page.php:198
+msgid "Product added."
+msgstr "Prodotto aggiunto."
+
+#: includes/class-admin-page.php:199
+msgid "Cart cancelled. Its link no longer works."
+msgstr "Carrello annullato. Il suo link non funziona più."
+
+#: includes/class-admin-page.php:200
+msgid "Here is a prepared cart with the same customer and products. The original cart gets no more reminders."
+msgstr "Ecco un carrello preparato con lo stesso cliente e gli stessi prodotti. Il carrello originale non riceve più promemoria."
+
+#: includes/class-admin-page.php:201
+msgid "Reminders stopped for this email. They start again only if the customer ticks the box again at checkout."
+msgstr "Promemoria fermati per questa email. Ripartono solo se il cliente spunta di nuovo la casella al checkout."
+
+#: includes/class-admin-page.php:222
+msgid "Right now"
+msgstr "In questo momento"
+
+#: includes/class-admin-page.php:226
+msgid "In progress"
+msgstr "In corso"
+
+#: includes/class-admin-page.php:226
+msgid "Carts with a known email, still being filled"
+msgstr "Carrelli con email nota, ancora in compilazione"
+
+#: includes/class-admin-page.php:227
+msgid "Abandoned"
+msgstr "Abbandonati"
+
+#: includes/class-admin-page.php:227
+msgid "Left idle past the waiting time"
+msgstr "Fermi oltre il tempo di attesa"
+
+#: includes/class-admin-page.php:228
+msgid "Reminders allowed"
+msgstr "Promemoria consentiti"
+
+#: includes/class-admin-page.php:228
+msgid "Open carts whose customer gave consent"
+msgstr "Carrelli aperti con il consenso del cliente"
+
+#: includes/class-admin-page.php:229
+msgid "Value still open"
+msgstr "Valore ancora aperto"
+
+#: includes/class-admin-page.php:229
+msgid "In progress and abandoned carts"
+msgstr "Carrelli in corso e abbandonati"
+
+#: includes/class-admin-page.php:230
+msgid "Prepared, waiting"
+msgstr "Preparati, in attesa"
+
+#: includes/class-admin-page.php:230
+msgid "Sent or opened, not ordered yet"
+msgstr "Inviati o aperti, non ancora ordinati"
+
+#. translators: %s: number of days.
+#: includes/class-admin-page.php:238
+#, php-format
+msgid "Last %s days"
+msgstr "Ultimi %s giorni"
+
+#: includes/class-admin-page.php:241
+msgid "Period"
+msgstr "Periodo"
+
+#. translators: %s: number of days.
+#: includes/class-admin-page.php:246
+#, php-format
+msgid "%s days"
+msgstr "%s giorni"
+
+#: includes/class-admin-page.php:254
+msgid "Became abandoned"
+msgstr "Abbandonati nel periodo"
+
+#: includes/class-admin-page.php:254
+msgid "Carts left idle in the period"
+msgstr "Carrelli rimasti fermi nel periodo"
+
+#: includes/class-admin-page.php:255
+msgid "Recovered"
+msgstr "Recuperati"
+
+#: includes/class-admin-page.php:255
+msgid "Orders placed after a reminder link"
+msgstr "Ordini arrivati da un link di promemoria"
+
+#: includes/class-admin-page.php:256
+msgid "Recovery rate"
+msgstr "Tasso di recupero"
+
+#: includes/class-admin-page.php:256
+msgid "Recovered out of those abandoned"
+msgstr "Recuperati su quelli abbandonati"
+
+#: includes/class-admin-page.php:257
+msgid "Recovered revenue"
+msgstr "Incasso recuperato"
+
+#: includes/class-admin-page.php:257
+msgid "Total of the recovered orders"
+msgstr "Totale degli ordini recuperati"
+
+#: includes/class-admin-page.php:258
+msgid "Reminders sent"
+msgstr "Promemoria inviati"
+
+#: includes/class-admin-page.php:258
+msgid "Emails that went out"
+msgstr "Email partite"
+
+#: includes/class-admin-page.php:259
+msgid "Prepared, ordered"
+msgstr "Preparati, ordinati"
+
+#. translators: %s: number of orders.
+#: includes/class-admin-page.php:259
+#, php-format
+msgid "%s order from carts you prepared"
+msgid_plural "%s orders from carts you prepared"
+msgstr[0] "%s ordine dai carrelli che hai preparato"
+msgstr[1] "%s ordini dai carrelli che hai preparato"
+
+#: includes/class-admin-page.php:266
+msgid "How the shop is set up"
+msgstr "Come è impostato il negozio"
+
+#: includes/class-admin-page.php:267
+msgid "Change these in Settings."
+msgstr "Puoi cambiarlo in Impostazioni."
+
+#: includes/class-admin-page.php:272
+msgid "On"
+msgstr "Attivo"
+
+#: includes/class-admin-page.php:272
+#: includes/class-admin-page.php:291
+msgid "Off"
+msgstr "Spento"
+
+#: includes/class-admin-page.php:273
+msgid "Saving carts once the customer gives an email at checkout, or is logged in."
+msgstr "Salva i carrelli appena il cliente scrive l'email al checkout, o se ha fatto l'accesso."
+
+#: includes/class-admin-page.php:276
+msgid "Asked"
+msgstr "Richiesto"
+
+#: includes/class-admin-page.php:276
+msgid "Not asked"
+msgstr "Non richiesto"
+
+#: includes/class-admin-page.php:281
+msgid "Customers see an unticked box under the email field and choose whether they want reminders."
+msgstr "I clienti vedono una casella non spuntata sotto il campo email e scelgono se vogliono i promemoria."
+
+#: includes/class-admin-page.php:282
+msgid "No consent box is shown at checkout."
+msgstr "Al checkout non compare nessuna casella di consenso."
+
+#: includes/class-admin-page.php:291
+msgid "Sending"
+msgstr "Attivi"
+
+#. translators: %s: number of reminder emails, 1 to 3.
+#: includes/class-admin-page.php:298
+#, php-format
+msgid "Up to %s reminder email for each abandoned cart."
+msgid_plural "Up to %s reminder emails for each abandoned cart."
+msgstr[0] "Fino a %s email di promemoria per ogni carrello abbandonato."
+msgstr[1] "Fino a %s email di promemoria per ogni carrello abbandonato."
+
+#: includes/class-admin-page.php:299
+msgid "No reminder emails are sent. Turn them on in Settings and in WooCommerce > Settings > Emails."
+msgstr "Non parte nessuna email di promemoria. Attivale in Impostazioni e in WooCommerce > Impostazioni > Email."
+
+#: includes/class-admin-page.php:305
+#: includes/class-admin-page.php:636
+msgid "Timing"
+msgstr "Tempi"
+
+#. translators: 1: minutes, 2: days, 3: days.
+#: includes/class-admin-page.php:311
+#, php-format
+msgid "Abandoned after %1$s minutes without changes, recoverable for %2$s days, deleted after %3$s days."
+msgstr "Abbandonato dopo %1$s minuti senza modifiche, recuperabile per %2$s giorni, cancellato dopo %3$s giorni."
+
+#: includes/class-admin-page.php:321
+msgid "Private"
+msgstr "Privato"
+
+#: includes/class-admin-page.php:322
+msgid "Carts stay in your database. Nothing is sent to an outside service."
+msgstr "I carrelli restano nel tuo database. Niente viene inviato a servizi esterni."
+
+#: includes/class-admin-page.php:330
+msgid "Latest carts"
+msgstr "Ultimi carrelli"
+
+#. translators: 1: number of carts, 2: number of days.
+#: includes/class-admin-page.php:334
+#, php-format
+msgid "%1$s cart saved in the last %2$s days."
+msgid_plural "%1$s carts saved in the last %2$s days."
+msgstr[0] "%1$s carrello salvato negli ultimi %2$s giorni."
+msgstr[1] "%1$s carrelli salvati negli ultimi %2$s giorni."
+
+#: includes/class-admin-page.php:338
+#: includes/woocommerce/class-cart-view.php:54
+msgid "All carts"
+msgstr "Tutti i carrelli"
+
+#. translators: %s: number of carts.
+#: includes/class-admin-page.php:377
+#, php-format
+msgid "%s cart matches."
+msgid_plural "%s carts match."
+msgstr[0] "%s carrello trovato."
+msgstr[1] "%s carrelli trovati."
+
+#: includes/class-admin-page.php:383
+#: includes/class-admin-page.php:439
+msgid "Origin"
+msgstr "Origine"
+
+#: includes/class-admin-page.php:385
+msgid "Any origin"
+msgstr "Qualsiasi origine"
+
+#: includes/class-admin-page.php:390
+#: includes/class-admin-page.php:440
+msgid "Status"
+msgstr "Stato"
+
+#: includes/class-admin-page.php:392
+msgid "Any status"
+msgstr "Qualsiasi stato"
+
+#: includes/class-admin-page.php:397
+msgid "Search by email"
+msgstr "Cerca per email"
+
+#: includes/class-admin-page.php:398
+#: includes/woocommerce/class-editor.php:104
+#: includes/woocommerce/class-privacy.php:105
+msgid "Email"
+msgstr "Email"
+
+#: includes/class-admin-page.php:399
+msgid "Filter"
+msgstr "Filtra"
+
+#: includes/class-admin-page.php:404
+msgid "Cart pages"
+msgstr "Pagine dei carrelli"
+
+#: includes/class-admin-page.php:413
+msgid "Previous"
+msgstr "Precedente"
+
+#: includes/class-admin-page.php:414
+msgid "Next"
+msgstr "Successiva"
+
+#: includes/class-admin-page.php:438
+#: includes/woocommerce/class-editor.php:90
+msgid "Customer"
+msgstr "Cliente"
+
+#: includes/class-admin-page.php:441
+msgid "Items"
+msgstr "Articoli"
+
+#: includes/class-admin-page.php:442
+#: includes/woocommerce/class-cart-view.php:80
+msgid "Value"
+msgstr "Valore"
+
+#. translators: %s: date and time.
+#: includes/class-admin-page.php:443
+#: includes/woocommerce/class-cart-view.php:78
+msgid "Reminders"
+msgstr "Promemoria"
+
+#: includes/class-admin-page.php:444
+msgid "Last activity"
+msgstr "Ultima attività"
+
+#: includes/class-admin-page.php:445
+msgid "Actions"
+msgstr "Azioni"
+
+#: includes/class-admin-page.php:452
+msgid "No cart matches these filters."
+msgstr "Nessun carrello corrisponde a questi filtri."
+
+#: includes/class-admin-page.php:452
+msgid "No saved carts yet."
+msgstr "Ancora nessun carrello salvato."
+
+#: includes/class-admin-page.php:454
+msgid "A cart appears here as soon as a customer with items in the cart types an email at checkout, or is logged in."
+msgstr "Un carrello compare qui appena un cliente con dei prodotti nel carrello scrive l'email al checkout, o se ha fatto l'accesso."
+
+#: includes/class-admin-page.php:476
+#: includes/woocommerce/class-cart-view.php:77
+msgid "Stopped"
+msgstr "Fermati"
+
+#: includes/class-admin-page.php:478
+msgid "Allowed"
+msgstr "Consentiti"
+
+#: includes/class-admin-page.php:486
+msgid "Stop reminders"
+msgstr "Ferma i promemoria"
+
+#. translators: %s: date and time.
+#: includes/class-admin-page.php:491
+#: includes/woocommerce/class-cart-view.php:77
+msgid "Not allowed"
+msgstr "Non consentiti"
+
+#: includes/class-admin-page.php:515
+#: includes/woocommerce/class-cart-view.php:106
+msgid "Edit"
+msgstr "Modifica"
+
+#: includes/class-admin-page.php:515
+msgid "View"
+msgstr "Vedi"
+
+#: includes/class-admin-page.php:527
+#: includes/woocommerce/class-cart-view.php:112
+msgid "Prepare from this"
+msgstr "Prepara da questo"
+
+#: includes/class-admin-page.php:544
+msgid "Saving carts"
+msgstr "Salvataggio dei carrelli"
+
+#: includes/class-admin-page.php:545
+msgid "Which carts the plugin keeps, and what customers see at checkout."
+msgstr "Quali carrelli tiene il plugin e cosa vedono i clienti al checkout."
+
+#: includes/class-admin-page.php:552
+msgid "Save carts"
+msgstr "Salva i carrelli"
+
+#: includes/class-admin-page.php:553
+msgid "A cart is saved once the customer is logged in or types an email at checkout. Carts without an email are never stored."
+msgstr "Un carrello si salva quando il cliente ha fatto l'accesso o scrive l'email al checkout. I carrelli senza email non vengono mai salvati."
+
+#: includes/class-admin-page.php:554
+msgid "Save carts with an email"
+msgstr "Salva i carrelli con email"
+
+#: includes/class-admin-page.php:559
+msgid "Ask for consent"
+msgstr "Chiedi il consenso"
+
+#: includes/class-admin-page.php:560
+msgid "Shows an unticked box under the email field on both checkouts. Reminders go only to customers who tick it, and the time they did is recorded. Whether you need consent depends on the law that applies to your shop."
+msgstr "Mostra una casella non spuntata sotto il campo email in entrambi i checkout. I promemoria vanno solo a chi la spunta, e viene registrato quando l'ha fatto. Se il consenso ti serve dipende dalla legge che si applica al tuo negozio."
+
+#: includes/class-admin-page.php:561
+msgid "Show the consent box"
+msgstr "Mostra la casella di consenso"
+
+#: includes/class-admin-page.php:566
+msgid "Text of the box"
+msgstr "Testo della casella"
+
+#: includes/class-admin-page.php:567
+msgid "Say plainly what the customer agrees to. Leave it empty to use the default text, which follows the site language."
+msgstr "Scrivi chiaramente a cosa acconsente il cliente. Lascialo vuoto per usare il testo predefinito, che segue la lingua del sito."
+
+#: includes/class-admin-page.php:579
+msgid "Reminder emails"
+msgstr "Email di promemoria"
+
+#: includes/class-admin-page.php:580
+msgid "Sent only for abandoned carts, with a link that puts the products back in the cart. Each step waits for the previous one; an order or a stop request ends the sequence."
+msgstr "Partono solo per i carrelli abbandonati, con un link che rimette i prodotti nel carrello. Ogni email aspetta la precedente; un ordine o una richiesta di stop chiude la sequenza."
+
+#: includes/class-admin-page.php:582
+msgid "Edit the email text"
+msgstr "Modifica il testo dell'email"
+
+#: includes/class-admin-page.php:591
+msgid "Number of reminders"
+msgstr "Numero di promemoria"
+
+#: includes/class-admin-page.php:592
+msgid "From 0 to 3. With 0 no reminder is sent and carts are only saved."
+msgstr "Da 0 a 3. Con 0 non parte nessun promemoria e i carrelli vengono solo salvati."
+
+#: includes/class-admin-page.php:593
+msgid "emails"
+msgstr "email"
+
+#. translators: %d: reminder number, 1 to 3.
+#: includes/class-admin-page.php:602
+#, php-format
+msgid "Reminder %d"
+msgstr "Promemoria %d"
+
+#: includes/class-admin-page.php:603
+msgid "Hours after the last change to the cart. A reminder never goes out before the cart counts as abandoned."
+msgstr "Ore dall'ultima modifica al carrello. Un promemoria non parte mai prima che il carrello conti come abbandonato."
+
+#: includes/class-admin-page.php:604
+msgid "hours"
+msgstr "ore"
+
+#: includes/class-admin-page.php:612
+msgid "Discount from reminder"
+msgstr "Sconto dal promemoria"
+
+#: includes/class-admin-page.php:613
+msgid "The reminder that first offers a discount, and every one after it. 0 offers none. The link applies the coupon by itself; it is limited to the customer's email and to one use, and ends with the link."
+msgstr "Il primo promemoria che offre uno sconto, e tutti i successivi. Con 0 nessuno sconto. Il link applica il coupon da solo; vale solo per l'email del cliente, per un solo uso, e scade con il link."
+
+#: includes/class-admin-page.php:614
+msgid "onwards"
+msgstr "in poi"
+
+#: includes/class-admin-page.php:619
+#: includes/woocommerce/class-cart-view.php:82
+#: includes/woocommerce/class-editor.php:177
+msgid "Discount"
+msgstr "Sconto"
+
+#: includes/class-admin-page.php:620
+msgid "A percentage of the products, or a fixed amount off the cart."
+msgstr "Una percentuale sui prodotti, o un importo fisso sul carrello."
+
+#: includes/class-admin-page.php:624
+#: includes/woocommerce/class-editor.php:185
+msgid "Discount type"
+msgstr "Tipo di sconto"
+
+#: includes/class-admin-page.php:626
+#: includes/woocommerce/class-editor.php:188
+msgid "% of the products"
+msgstr "% sui prodotti"
+
+#. translators: %s: currency symbol.
+#: includes/class-admin-page.php:627
+#: includes/woocommerce/class-editor.php:189
+#, php-format
+msgid "%s off the cart"
+msgstr "%s sul carrello"
+
+#: includes/class-admin-page.php:637
+msgid "When a cart counts as abandoned, how long it can be recovered, and when it is deleted. A background job checks every 5 minutes."
+msgstr "Quando un carrello conta come abbandonato, per quanto si può recuperare e quando viene cancellato. Un'attività in background controlla ogni 5 minuti."
+
+#: includes/class-admin-page.php:646
+msgid "Abandoned after"
+msgstr "Abbandonato dopo"
+
+#: includes/class-admin-page.php:647
+msgid "Minutes without any change to the cart. If the customer comes back, the cart is in progress again."
+msgstr "Minuti senza nessuna modifica al carrello. Se il cliente torna, il carrello torna in corso."
+
+#: includes/class-admin-page.php:648
+msgid "minutes"
+msgstr "minuti"
+
+#: includes/class-admin-page.php:655
+msgid "Recoverable for"
+msgstr "Recuperabile per"
+
+#: includes/class-admin-page.php:656
+msgid "Days after the last change. Then the abandoned cart expires and no reminder goes out for it."
+msgstr "Giorni dall'ultima modifica. Poi il carrello abbandonato scade e per lui non parte nessun promemoria."
+
+#: includes/class-admin-page.php:657
+#: includes/class-admin-page.php:666
+#: includes/woocommerce/class-editor.php:129
+msgid "days"
+msgstr "giorni"
+
+#: includes/class-admin-page.php:664
+msgid "Deleted after"
+msgstr "Cancellato dopo"
+
+#: includes/class-admin-page.php:665
+msgid "Days after the last change, whatever the status. Orders are not touched: the plugin only deletes its own copy of the cart."
+msgstr "Giorni dall'ultima modifica, qualunque sia lo stato. Gli ordini non vengono toccati: il plugin cancella solo la sua copia del carrello."
+
+#: includes/class-admin-page.php:674
+msgid "Data"
+msgstr "Dati"
+
+#: includes/class-admin-page.php:675
+msgid "Saved carts can be exported and erased from Tools > Export Personal Data and Erase Personal Data."
+msgstr "I carrelli salvati si possono esportare e cancellare da Strumenti > Esporta dati personali e Cancella dati personali."
+
+#: includes/class-admin-page.php:682
+msgid "Data on uninstall"
+msgstr "Dati alla disinstallazione"
+
+#: includes/class-admin-page.php:683
+msgid "Leave this off to keep saved carts and settings if you uninstall the plugin and install it again later."
+msgstr "Lascialo spento per tenere carrelli e impostazioni se disinstalli il plugin e lo reinstalli più avanti."
+
+#: includes/class-admin-page.php:684
+msgid "Delete everything on uninstall"
+msgstr "Cancella tutto alla disinstallazione"
+
+#: includes/class-admin-page.php:689
+msgid "Save settings"
+msgstr "Salva le impostazioni"
+
+#: includes/class-admin-page.php:701
+#: includes/class-admin-page.php:723
+#: includes/woocommerce/class-editor.php:373
+#: includes/woocommerce/class-editor.php:433
+msgid "You do not have permission to change these settings."
+msgstr "Non hai i permessi per cambiare queste impostazioni."
+
+#: includes/class-settings.php:54
+msgid "Email me a reminder if I leave items in my cart"
+msgstr "Inviami un promemoria se lascio dei prodotti nel carrello"
+
+#: includes/class-ui.php:111
+msgctxt "status of one cart"
+msgid "In progress"
+msgstr "In corso"
+
+#: includes/class-ui.php:112
+msgctxt "status of one cart"
+msgid "Abandoned"
+msgstr "Abbandonato"
+
+#: includes/class-ui.php:113
+msgctxt "status of one cart"
+msgid "Draft"
+msgstr "Bozza"
+
+#: includes/class-ui.php:114
+msgctxt "status of one cart"
+msgid "Sent"
+msgstr "Inviato"
+
+#: includes/class-ui.php:115
+msgctxt "status of one cart"
+msgid "Reopened"
+msgstr "Riaperto"
+
+#: includes/class-ui.php:116
+msgctxt "status of one cart"
+msgid "Ordered"
+msgstr "Ordinato"
+
+#: includes/class-ui.php:117
+msgctxt "status of one cart"
+msgid "Expired"
+msgstr "Scaduto"
+
+#: includes/class-ui.php:118
+msgctxt "status of one cart"
+msgid "Cancelled"
+msgstr "Annullato"
+
+#: includes/class-ui.php:146
+msgid "Prepared"
+msgstr "Preparato"
+
+#: includes/class-ui.php:146
+msgid "From the shop"
+msgstr "Dal negozio"
+
+#. translators: %s: a span of time, such as "5 minutes".
+#: includes/class-ui.php:177
+#, php-format
+msgid "%s ago"
+msgstr "%s fa"
+
+#. translators: %s: customer's first name.
+#: includes/templates/emails/drovne-cart-reminder.php:31
+#: includes/templates/emails/drovne-prepared-cart.php:31
+#: includes/templates/emails/plain/drovne-cart-reminder.php:27
+#: includes/templates/emails/plain/drovne-prepared-cart.php:27
+#, php-format
+msgid "Hi %s,"
+msgstr "Ciao %s,"
+
+#: includes/templates/emails/drovne-cart-reminder.php:33
+#: includes/templates/emails/drovne-prepared-cart.php:33
+#: includes/templates/emails/plain/drovne-cart-reminder.php:29
+#: includes/templates/emails/plain/drovne-prepared-cart.php:29
+msgid "Hi,"
+msgstr "Ciao,"
+
+#: includes/templates/emails/drovne-cart-reminder.php:37
+#: includes/templates/emails/plain/drovne-cart-reminder.php:31
+msgid "you left these products in your cart. We kept it for you: one click and you are back at the checkout."
+msgstr "hai lasciato questi prodotti nel carrello. Te l'abbiamo tenuto da parte: con un clic torni al checkout."
+
+#: includes/templates/emails/drovne-cart-reminder.php:42
+#: includes/templates/emails/drovne-prepared-cart.php:48
+#: includes/woocommerce/class-cart-view.php:128
+#: includes/woocommerce/class-editor.php:221
+msgid "Product"
+msgstr "Prodotto"
+
+#: includes/templates/emails/drovne-cart-reminder.php:43
+#: includes/templates/emails/drovne-prepared-cart.php:49
+#: includes/woocommerce/class-cart-view.php:129
+#: includes/woocommerce/class-editor.php:224
+#: includes/woocommerce/class-editor.php:263
+msgid "Quantity"
+msgstr "Quantità"
+
+#: includes/templates/emails/drovne-cart-reminder.php:44
+#: includes/templates/emails/drovne-prepared-cart.php:50
+#: includes/woocommerce/class-prices.php:126
+msgid "Price"
+msgstr "Prezzo"
+
+#. translators: 1: discount, such as "10% off", 2: coupon code.
+#: includes/templates/emails/drovne-cart-reminder.php:67
+#: includes/templates/emails/drovne-prepared-cart.php:73
+#: includes/templates/emails/plain/drovne-cart-reminder.php:39
+#: includes/templates/emails/plain/drovne-prepared-cart.php:43
+#, php-format
+msgid "%1$s with code %2$s, already applied when you open your cart."
+msgstr "%1$s con il codice %2$s, già applicato quando apri il carrello."
+
+#: includes/templates/emails/drovne-cart-reminder.php:73
+#: includes/templates/emails/plain/drovne-cart-reminder.php:42
+msgid "Complete your order"
+msgstr "Completa l'ordine"
+
+#: includes/templates/emails/drovne-cart-reminder.php:82
+#: includes/templates/emails/plain/drovne-cart-reminder.php:49
+msgid "Stop these reminders"
+msgstr "Non inviarmi più questi promemoria"
+
+#: includes/templates/emails/drovne-prepared-cart.php:37
+#: includes/templates/emails/plain/drovne-prepared-cart.php:31
+msgid "we put these products in a cart for you. Open it, check it, and complete the order when you are ready."
+msgstr "abbiamo messo questi prodotti in un carrello per te. Aprilo, controllalo e completa l'ordine quando vuoi."
+
+#: includes/templates/emails/drovne-prepared-cart.php:79
+#: includes/templates/emails/plain/drovne-prepared-cart.php:46
+msgid "Open your cart"
+msgstr "Apri il tuo carrello"
+
+#. translators: %s: date.
+#: includes/templates/emails/drovne-prepared-cart.php:85
+#: includes/templates/emails/plain/drovne-prepared-cart.php:49
+#, php-format
+msgid "The link works until %s."
+msgstr "Il link funziona fino al %s."
+
+#: includes/woocommerce/class-cart-view.php:42
+msgid "This cart no longer exists. Carts are deleted after the retention period."
+msgstr "Questo carrello non esiste più. I carrelli vengono cancellati dopo il periodo di conservazione."
+
+#: includes/woocommerce/class-cart-view.php:61
+msgid "No email yet"
+msgstr "Ancora senza email"
+
+#. translators: 1: cart number, 2: origin, such as "From the shop".
+#: includes/woocommerce/class-cart-view.php:65
+#, php-format
+msgid "Cart #%1$d · %2$s"
+msgstr "Carrello n. %1$d · %2$s"
+
+#: includes/woocommerce/class-cart-view.php:74
+#: includes/woocommerce/class-editor.php:109
+#: includes/woocommerce/class-privacy.php:109
+msgid "First name"
+msgstr "Nome"
+
+#: includes/woocommerce/class-cart-view.php:75
+msgid "Account"
+msgstr "Account"
+
+#: includes/woocommerce/class-cart-view.php:75
+msgid "Guest"
+msgstr "Ospite"
+
+#. translators: %s: date and time.
+#: includes/woocommerce/class-cart-view.php:77
+#, php-format
+msgid "Allowed since %s"
+msgstr "Consentiti dal %s"
+
+#: includes/woocommerce/class-cart-view.php:85
+#: includes/woocommerce/class-editor.php:151
+msgid "Stock"
+msgstr "Magazzino"
+
+#: includes/woocommerce/class-cart-view.php:85
+#: includes/woocommerce/class-editor.php:161
+msgid "Reserved"
+msgstr "Prenotati"
+
+#: includes/woocommerce/class-cart-view.php:85
+msgid "Not reserved"
+msgstr "Non prenotati"
+
+#: includes/woocommerce/class-cart-view.php:88
+#: includes/woocommerce/class-cart-view.php:91
+msgid "Link works until"
+msgstr "Il link funziona fino al"
+
+#: includes/woocommerce/class-cart-view.php:96
+msgid "Order"
+msgstr "Ordine"
+
+#: includes/woocommerce/class-cart-view.php:106
+msgid "View in the editor"
+msgstr "Vedi nell'editor"
+
+#: includes/woocommerce/class-cart-view.php:121
+#: includes/woocommerce/class-editor.php:208
+#: includes/woocommerce/class-privacy.php:113
+msgid "Products"
+msgstr "Prodotti"
+
+#: includes/woocommerce/class-cart-view.php:122
+msgid "As saved before the order. The order has the final lines."
+msgstr "Come salvati prima dell'ordine. Le righe definitive sono nell'ordine."
+
+#: includes/woocommerce/class-cart-view.php:122
+msgid "As saved for this cart."
+msgstr "Come salvati per questo carrello."
+
+#: includes/woocommerce/class-cart-view.php:130
+#: includes/woocommerce/class-editor.php:223
+#: includes/woocommerce/class-editor.php:259
+msgid "Agreed price"
+msgstr "Prezzo concordato"
+
+#: includes/woocommerce/class-cart-view.php:135
+msgid "No products."
+msgstr "Nessun prodotto."
+
+#: includes/woocommerce/class-cart-view.php:159
+msgid "Timeline"
+msgstr "Cronologia"
+
+#: includes/woocommerce/class-cart-view.php:160
+msgid "Newest first. Times are in the site's time zone."
+msgstr "Prima i più recenti. Gli orari sono nel fuso orario del sito."
+
+#: includes/woocommerce/class-cart-view.php:164
+msgid "Nothing recorded yet."
+msgstr "Ancora niente di registrato."
+
+#: includes/woocommerce/class-cart-view.php:189
+msgid "Cart saved"
+msgstr "Carrello salvato"
+
+#: includes/woocommerce/class-cart-view.php:190
+msgid "Left idle: abandoned"
+msgstr "Rimasto fermo: abbandonato"
+
+#: includes/woocommerce/class-cart-view.php:191
+msgctxt "event in the timeline of a cart"
+msgid "Expired"
+msgstr "Scaduto"
+
+#: includes/woocommerce/class-cart-view.php:192
+msgid "Opened from the link"
+msgstr "Aperto dal link"
+
+#: includes/woocommerce/class-cart-view.php:193
+msgctxt "event in the timeline of a cart"
+msgid "Ordered"
+msgstr "Ordinato"
+
+#: includes/woocommerce/class-cart-view.php:194
+msgid "Reminders stopped"
+msgstr "Promemoria fermati"
+
+#: includes/woocommerce/class-cart-view.php:195
+msgid "Prepared by the shop"
+msgstr "Preparato dal negozio"
+
+#: includes/woocommerce/class-cart-view.php:196
+msgid "Sent to the customer"
+msgstr "Inviato al cliente"
+
+#: includes/woocommerce/class-cart-view.php:197
+msgid "Turned into a prepared cart"
+msgstr "Trasformato in carrello preparato"
+
+#. translators: %d: reminder number.
+#: includes/woocommerce/class-cart-view.php:201
+#, php-format
+msgid "Reminder %d sent"
+msgstr "Promemoria %d inviato"
+
+#: includes/woocommerce/class-coupons.php:48
+msgid "Choose a percentage or a fixed amount for the discount."
+msgstr "Scegli una percentuale o un importo fisso per lo sconto."
+
+#: includes/woocommerce/class-coupons.php:51
+msgid "A percentage discount can be at most 100."
+msgstr "Uno sconto in percentuale può essere al massimo 100."
+
+#: includes/woocommerce/class-coupons.php:54
+msgid "Add the customer's email address before adding a discount: the coupon is limited to it."
+msgstr "Aggiungi l'email del cliente prima dello sconto: il coupon vale solo per quell'indirizzo."
+
+#. translators: %s: percentage, such as 10.
+#: includes/woocommerce/class-coupons.php:109
+#, php-format
+msgid "%s%% off"
+msgstr "%s%% di sconto"
+
+#. translators: %s: amount with currency, such as €5.00.
+#: includes/woocommerce/class-coupons.php:111
+#, php-format
+msgid "%s off"
+msgstr "%s di sconto"
+
+#. translators: %d: cart number.
+#: includes/woocommerce/class-coupons.php:186
+#, php-format
+msgid "Made by DROVNE Cart Recovery and Order Preparation for cart #%d. Limited to the customer's email and to one use."
+msgstr "Creato da DROVNE Cart Recovery and Order Preparation per il carrello n. %d. Valido solo per l'email del cliente e per un solo uso."
+
+#: includes/woocommerce/class-editor.php:56
+msgid "Copied"
+msgstr "Copiato"
+
+#: includes/woocommerce/class-editor.php:91
+msgid "Choose a registered customer, or just type an email for a guest."
+msgstr "Scegli un cliente registrato, oppure scrivi solo un'email per un ospite."
+
+#: includes/woocommerce/class-editor.php:95
+msgid "Registered customer"
+msgstr "Cliente registrato"
+
+#: includes/woocommerce/class-editor.php:96
+msgid "Search by name or email"
+msgstr "Cerca per nome o email"
+
+#: includes/woocommerce/class-editor.php:101
+msgid "Optional. A registered customer also sees a notice in the shop when logged in."
+msgstr "Facoltativo. Un cliente registrato vede anche un avviso nel negozio quando fa l'accesso."
+
+#: includes/woocommerce/class-editor.php:106
+msgid "Leave it empty to use the email of the registered customer."
+msgstr "Lascialo vuoto per usare l'email del cliente registrato."
+
+#: includes/woocommerce/class-editor.php:117
+msgid "Message and link"
+msgstr "Messaggio e link"
+
+#: includes/woocommerce/class-editor.php:118
+msgid "The message appears in the email and on the cart page when the customer opens the link."
+msgstr "Il messaggio compare nell'email e nella pagina del carrello quando il cliente apre il link."
+
+#: includes/woocommerce/class-editor.php:122
+msgid "Message to the customer"
+msgstr "Messaggio per il cliente"
+
+#: includes/woocommerce/class-editor.php:126
+msgid "The link works for"
+msgstr "Il link funziona per"
+
+#: includes/woocommerce/class-editor.php:134
+msgid "Link to the cart"
+msgstr "Link al carrello"
+
+#: includes/woocommerce/class-editor.php:137
+msgid "Copy"
+msgstr "Copia"
+
+#: includes/woocommerce/class-editor.php:139
+msgid "Send it on WhatsApp, by text message or in a chat. It works as soon as the cart is saved."
+msgstr "Mandalo su WhatsApp, per SMS o in chat. Funziona appena il carrello è salvato."
+
+#: includes/woocommerce/class-editor.php:152
+msgid "Reserved products cannot be bought by other customers until the customer orders, the link expires or you cancel the cart."
+msgstr "I prodotti prenotati non possono essere comprati da altri clienti finché il cliente non ordina, il link non scade o non annulli il carrello."
+
+#: includes/woocommerce/class-editor.php:158
+msgid "Reserve these products for the customer"
+msgstr "Prenota questi prodotti per il cliente"
+
+#. translators: %s: product names.
+#: includes/woocommerce/class-editor.php:167
+#, php-format
+msgid "Stock is not tracked for %s, so these cannot be reserved. Turn on \"Manage stock\" in the product to reserve it."
+msgstr "Per %s il magazzino non è gestito, quindi non si possono prenotare. Attiva \"Gestisci magazzino\" nel prodotto per prenotarlo."
+
+#: includes/woocommerce/class-editor.php:178
+msgid "A WooCommerce coupon only for this customer's email, for one order, ending with the link. The link applies it by itself."
+msgstr "Un coupon WooCommerce valido solo per l'email di questo cliente, per un ordine, che scade con il link. Il link lo applica da solo."
+
+#: includes/woocommerce/class-editor.php:182
+msgid "Amount"
+msgstr "Importo"
+
+#: includes/woocommerce/class-editor.php:187
+msgid "No discount"
+msgstr "Nessuno sconto"
+
+#. translators: %s: coupon code.
+#: includes/woocommerce/class-editor.php:196
+#, php-format
+msgid "Coupon code: %s"
+msgstr "Codice coupon: %s"
+
+#: includes/woocommerce/class-editor.php:209
+msgid "Leave the agreed price empty for the shop price of the day. An agreed price follows the line when the customer changes the quantity."
+msgstr "Lascia vuoto il prezzo concordato per usare il prezzo del negozio del giorno. Un prezzo concordato resta sulla riga anche se il cliente cambia la quantità."
+
+#: includes/woocommerce/class-editor.php:222
+msgid "Shop price"
+msgstr "Prezzo del negozio"
+
+#: includes/woocommerce/class-editor.php:225
+msgid "Total"
+msgstr "Totale"
+
+#: includes/woocommerce/class-editor.php:226
+msgid "Remove"
+msgstr "Togli"
+
+#: includes/woocommerce/class-editor.php:233
+msgid "No products yet."
+msgstr "Ancora nessun prodotto."
+
+#: includes/woocommerce/class-editor.php:234
+msgid "Search a product below and add it."
+msgstr "Cerca un prodotto qui sotto e aggiungilo."
+
+#: includes/woocommerce/class-editor.php:253
+msgid "Not for sale"
+msgstr "Non in vendita"
+
+#: includes/woocommerce/class-editor.php:270
+msgid "Remove this product"
+msgstr "Togli questo prodotto"
+
+#: includes/woocommerce/class-editor.php:279
+msgid "Total before discount"
+msgstr "Totale prima dello sconto"
+
+#: includes/woocommerce/class-editor.php:289
+msgid "Product to add"
+msgstr "Prodotto da aggiungere"
+
+#: includes/woocommerce/class-editor.php:290
+msgid "Search a product by name or SKU"
+msgstr "Cerca un prodotto per nome o SKU"
+
+#: includes/woocommerce/class-editor.php:291
+msgid "Quantity to add"
+msgstr "Quantità da aggiungere"
+
+#: includes/woocommerce/class-editor.php:293
+msgid "Add product"
+msgstr "Aggiungi prodotto"
+
+#: includes/woocommerce/class-editor.php:299
+msgid "Cancel this cart"
+msgstr "Annulla questo carrello"
+
+#: includes/woocommerce/class-editor.php:301
+msgid "Save draft"
+msgstr "Salva bozza"
+
+#: includes/woocommerce/class-editor.php:302
+msgid "Save and send again"
+msgstr "Salva e invia di nuovo"
+
+#: includes/woocommerce/class-editor.php:302
+msgid "Save and send by email"
+msgstr "Salva e invia per email"
+
+#: includes/woocommerce/class-editor.php:304
+msgid "This cart can no longer change."
+msgstr "Questo carrello non può più cambiare."
+
+#: includes/woocommerce/class-links.php:208
+msgid "You will not receive more reminders about your cart. If you change your mind, tick the box at checkout again."
+msgstr "Non riceverai altri promemoria sul tuo carrello. Se cambi idea, spunta di nuovo la casella al checkout."
+
+#: includes/woocommerce/class-links.php:203
+msgid "This link is not valid. If you keep receiving reminders, reply to the email and we will stop them."
+msgstr "Questo link non è valido. Se continui a ricevere promemoria, rispondi all'email e li fermeremo."
+
+#: includes/woocommerce/class-links.php:258
+msgid "This link has expired or is no longer valid. The products may still be in the shop."
+msgstr "Questo link è scaduto o non è più valido. I prodotti potrebbero essere ancora in negozio."
+
+#. translators: 1: link that replaces the cart, 2: link that adds to the cart.
+#: includes/woocommerce/class-links.php:280
+#, php-format
+msgid "Your cart already has other products. <a href=\"%1$s\" class=\"button\">Replace them with the saved cart</a> <a href=\"%2$s\" class=\"button\">Add the saved products</a>"
+msgstr "Il tuo carrello contiene già altri prodotti. <a href=\"%1$s\" class=\"button\">Sostituiscili con il carrello salvato</a> <a href=\"%2$s\" class=\"button\">Aggiungi i prodotti salvati</a>"
+
+#: includes/woocommerce/class-links.php:345
+msgid "Some products of your saved cart are no longer available and were left out."
+msgstr "Alcuni prodotti del carrello salvato non sono più disponibili e sono stati esclusi."
+
+#: includes/woocommerce/class-prepared.php:63
+msgid "This prepared cart no longer exists."
+msgstr "Questo carrello preparato non esiste più."
+
+#: includes/woocommerce/class-prepared.php:69
+msgid "This cart was already ordered, has expired or was cancelled, so it can no longer change."
+msgstr "Questo carrello è già stato ordinato, è scaduto o è stato annullato, quindi non può più cambiare."
+
+#: includes/woocommerce/class-prepared.php:85
+msgid "Enter the customer's email address, or choose a registered customer."
+msgstr "Scrivi l'indirizzo email del cliente, oppure scegli un cliente registrato."
+
+#. translators: 1: product name, 2: units free.
+#: includes/woocommerce/class-prepared.php:128
+#, php-format
+msgid "Only %2$d of \"%1$s\" are free to reserve, so nothing was reserved. Lower the quantity or leave the reservation off."
+msgstr "Solo %2$d di \"%1$s\" sono liberi da prenotare, quindi non è stato prenotato niente. Riduci la quantità o lascia spenta la prenotazione."
+
+#: includes/woocommerce/class-prepared.php:145
+msgid "The cart could not be saved. Try again."
+msgstr "Non è stato possibile salvare il carrello. Riprova."
+
+#: includes/woocommerce/class-prepared.php:168
+msgid "This cart can no longer be sent."
+msgstr "Questo carrello non si può più inviare."
+
+#: includes/woocommerce/class-prepared.php:171
+msgid "Add the customer's email address before sending."
+msgstr "Aggiungi l'indirizzo email del cliente prima di inviare."
+
+#: includes/woocommerce/class-prepared.php:174
+msgid "Add at least one product before sending."
+msgstr "Aggiungi almeno un prodotto prima di inviare."
+
+#: includes/woocommerce/class-prepared.php:179
+msgid "The \"Prepared cart\" email is turned off in WooCommerce > Settings > Emails. Turn it on, or copy the link and send it yourself."
+msgstr "L'email \"Carrello preparato\" è spenta in WooCommerce > Impostazioni > Email. Attivala, oppure copia il link e mandalo tu."
+
+#: includes/woocommerce/class-prepared.php:182
+msgid "The email could not be sent. Check that your site can send email, or copy the link and send it yourself."
+msgstr "Non è stato possibile inviare l'email. Controlla che il sito possa inviare email, oppure copia il link e mandalo tu."
+
+#. translators: %s: link that opens the prepared cart.
+#: includes/woocommerce/class-prepared.php:321
+#, php-format
+msgid "We prepared a cart for you. <a href=\"%s\" class=\"button\">Open it</a>"
+msgstr "Abbiamo preparato un carrello per te. <a href=\"%s\" class=\"button\">Aprilo</a>"
+
+#: includes/woocommerce/class-prepared.php:358
+msgid "An agreed price must be a number of zero or more. That line keeps the shop price."
+msgstr "Un prezzo concordato deve essere un numero, zero o più. Quella riga tiene il prezzo del negozio."
+
+#: includes/woocommerce/class-prepared.php:379
+msgid "That product cannot be bought right now, so it was not added."
+msgstr "Quel prodotto ora non si può acquistare, quindi non è stato aggiunto."
+
+#: includes/woocommerce/class-prepared.php:382
+msgid "Choose one exact variation, not the main product."
+msgstr "Scegli una variante precisa, non il prodotto principale."
+
+#: includes/woocommerce/class-prepared.php:389
+msgid "This variation leaves an option open (for example \"any size\"). Choose a variation with every option set."
+msgstr "Questa variante lascia un'opzione aperta (per esempio \"qualsiasi taglia\"). Scegli una variante con tutte le opzioni impostate."
+
+#: includes/woocommerce/class-prices.php:127
+msgid "agreed with the shop"
+msgstr "concordato con il negozio"
+
+#: includes/woocommerce/class-privacy.php:44
+msgid "When you enter your email address at checkout, we save a copy of your cart with that address, your first name and whether you asked for reminders, so we can help you finish the order. The copy is deleted when you empty your cart, on request, and in any case after the period set by the shop. If you ask us to stop reminders, we keep a one-way code made from your address, not the address itself, so we can respect that choice. This plugin does not send any of this to third parties."
+msgstr "Quando scrivi il tuo indirizzo email al checkout, salviamo una copia del tuo carrello con quell'indirizzo, il tuo nome e la tua scelta sui promemoria, per aiutarti a completare l'ordine. La copia viene cancellata quando svuoti il carrello, su richiesta e comunque dopo il periodo stabilito dal negozio. Se ci chiedi di fermare i promemoria, conserviamo un codice non reversibile ricavato dal tuo indirizzo, non l'indirizzo stesso, per rispettare la tua scelta. Questo plugin non invia nessuno di questi dati a terzi."
+
+#: includes/woocommerce/class-privacy.php:58
+#: includes/woocommerce/class-privacy.php:73
+#: includes/woocommerce/class-privacy.php:101
+msgid "Saved carts"
+msgstr "Carrelli salvati"
+
+#: includes/woocommerce/class-privacy.php:117
+msgid "Reminder consent given (UTC)"
+msgstr "Consenso ai promemoria dato il (UTC)"
+
+#: includes/woocommerce/class-privacy.php:118
+msgid "No"
+msgstr "No"
+
+#: includes/woocommerce/class-privacy.php:121
+msgid "Saved on (UTC)"
+msgstr "Salvato il (UTC)"
+
+#: includes/woocommerce/emails/class-prepared-email.php:39
+msgid "Prepared cart"
+msgstr "Carrello preparato"
+
+#: includes/woocommerce/emails/class-prepared-email.php:40
+msgid "Sent by DROVNE Cart Recovery and Order Preparation when you prepare a cart for a customer and click \"Save and send by email\"."
+msgstr "Inviata da DROVNE Cart Recovery and Order Preparation quando prepari un carrello per un cliente e clicchi \"Salva e invia per email\"."
+
+#: includes/woocommerce/emails/class-prepared-email.php:55
+msgid "{site_title} prepared a cart for you"
+msgstr "{site_title} ha preparato un carrello per te"
+
+#: includes/woocommerce/emails/class-prepared-email.php:62
+msgid "Your cart is ready"
+msgstr "Il tuo carrello è pronto"
+
+#: includes/woocommerce/emails/class-prepared-email.php:69
+msgid "You can change quantities or add other products before you pay. Reply to this email if you have a question."
+msgstr "Puoi cambiare le quantità o aggiungere altri prodotti prima di pagare. Rispondi a questa email se hai domande."
+
+#: includes/woocommerce/emails/class-prepared-email.php:111
+#: includes/woocommerce/emails/class-reminder-email.php:163
+msgid "Sample product"
+msgstr "Prodotto di esempio"
+
+#: includes/woocommerce/emails/class-reminder-email.php:46
+msgid "Cart reminder"
+msgstr "Promemoria carrello"
+
+#: includes/woocommerce/emails/class-reminder-email.php:47
+msgid "Sent by DROVNE Cart Recovery and Order Preparation to customers who left products in their cart and agreed to reminders. The number of reminders and their timing are set in Cart Recovery > Settings."
+msgstr "Inviata da DROVNE Cart Recovery and Order Preparation ai clienti che hanno lasciato prodotti nel carrello e hanno accettato i promemoria. Numero e tempi dei promemoria si impostano in Cart Recovery > Impostazioni."
+
+#: includes/woocommerce/emails/class-reminder-email.php:62
+msgid "You left something in your cart at {site_title}"
+msgstr "Hai lasciato qualcosa nel carrello su {site_title}"
+
+#: includes/woocommerce/emails/class-reminder-email.php:69
+msgid "Your cart is waiting for you"
+msgstr "Il tuo carrello ti aspetta"
+
+#: includes/woocommerce/emails/class-reminder-email.php:76
+msgid "If you have a question about these products, reply to this email."
+msgstr "Se hai domande su questi prodotti, rispondi a questa email."
+
+#: includes/woocommerce/emails/class-reminder-email.php:174
+msgid "You receive this email because you left products in your cart at our shop."
+msgstr "Ricevi questa email perché hai lasciato dei prodotti nel carrello del nostro negozio."
+
+#: includes/woocommerce/emails/class-reminder-email.php:175
+msgid "You receive this email because you asked for a reminder at checkout."
+msgstr "Ricevi questa email perché al checkout hai chiesto un promemoria."
+
+#. translators: %s: link that confirms.
+#: includes/woocommerce/class-links.php:213
+#, php-format
+msgid "Do you want to stop the reminders about your cart? <a href=\"%s\" class=\"button\">Stop reminders</a>"
+msgstr "Vuoi interrompere i promemoria sul tuo carrello? <a href=\"%s\" class=\"button\">Interrompi i promemoria</a>"
